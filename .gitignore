@@ -1,3 +1,7 @@
+# Ignore Word and PDF Docs
+*.docx
+*.pdf
+
 # Byte-compiled / optimized / DLL files
 __pycache__/
 *.py[codz]
